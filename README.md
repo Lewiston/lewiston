@@ -10,7 +10,7 @@
 
 ### 📚 Currently Learning
 
-Diving deep into MongoDB and Prisma to elevate my backend game.
+System Design.
 
 ### 🤝 Looking to Collaborate
 
