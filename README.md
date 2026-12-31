@@ -1,43 +1,50 @@
-# 👨‍💻 Mbunganu Lewiston M.
+# Mbunganu Lewiston
 
-## Full Stack Developer & Product Designer
+I design things, then I build them. Lately, some of them are AI workflows.
 
-> I'm a creative problem-solver with a knack for blending design and development. Driven by a passion for crafting user-centric digital experiences that uplift communities, I thrive at the intersection of technology and empathy.
+I'm a design engineer in Buea, Cameroon, at the foot of Mount Cameroon. I started in brand identity, moved to product design, and now I write the code too, so nothing gets lost in between.
 
-### 🛠️ Tech Stack
+Each of these opens a page on [mbunganulewiston.com](https://mbunganulewiston.com). The symbols are projects, and the letters spell my name. Every page there has a Code view that shows how it's built.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Next Js](https://img.shields.io/badge/Next%20Js-333?style=for-the-badge&logo=nextjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-333?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-333?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-333?style=for-the-badge&logo=fastapi&logoColor=white) ![Insomia](https://img.shields.io/badge/Insomia-333?style=for-the-badge&logo=insomia&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-333?style=for-the-badge&logo=figma&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-333?style=for-the-badge&logo=scss&logoColor=white) ![PostGreSQL](https://img.shields.io/badge/PostGreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Directus](https://img.shields.io/badge/Directus-333?style=for-the-badge&logo=directus&logoColor=white)
+<p>
+  <a href="https://mbunganulewiston.com/work/bridge-hr"><img src="marks/bubble.svg" width="56" height="56" alt="Speech bubble: Bridge HR, video interviews run by AI" title="Bridge HR"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/work/ai-agent-workflows"><img src="marks/loop.svg" width="56" height="56" alt="Loop: AI agent workflows at Zotech" title="AI Agent Workflows"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/work/worknova"><img src="marks/star.svg" width="56" height="56" alt="Star: WorkNova, one workspace for projects" title="WorkNova"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/work/paramount"><img src="marks/heart.svg" width="56" height="56" alt="Heart: Paramount Health &amp; Wellness, a clinic made easier to find" title="Paramount Health &amp; Wellness"></a>
+</p>
 
-### 📚 Currently Learning
+<p>
+  <a href="https://mbunganulewiston.com/about"><img src="marks/l.svg" width="56" height="56" alt="L: Lewiston, about me" title="Lewiston"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/everything"><img src="marks/e.svg" width="56" height="56" alt="E: everything in one list" title="Everything"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/writing"><img src="marks/w.svg" width="56" height="56" alt="W: writing on branding, UX and code" title="Writing"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/contact"><img src="marks/i.svg" width="56" height="56" alt="I: in touch, how to reach me" title="In touch"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/work/sso"><img src="marks/s.svg" width="56" height="56" alt="S: single sign-on, one account for every Zotech product" title="Single sign-on"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/work/ers"><img src="marks/t.svg" width="56" height="56" alt="T: Tests de Langues, online exam registration" title="Tests de Langues"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/resume"><img src="marks/o.svg" width="56" height="56" alt="O: on paper, my resume" title="On paper"></a>&nbsp;&nbsp;
+  <a href="https://mbunganulewiston.com/now"><img src="marks/n.svg" width="56" height="56" alt="N: what I'm working on now" title="Now"></a>
+</p>
 
-System Design.
+## What I'm working on
 
-### 🤝 Looking to Collaborate
+- **[Bridge HR](https://mbunganulewiston.com/work/bridge-hr)**, since 2026. An AI interviewer asks the questions and employers review the scored answers. I'm one of the front-end engineers at Bridge Labs.
+- **[AI workflows at Zotech](https://mbunganulewiston.com/work/ai-agent-workflows)**, 2026. Agents that research, audit, plan and report on clients' search visibility. I lead engineering and build them.
+- **[WorkNova](https://mbunganulewiston.com/work/worknova)**, since 2024. Project planning, delivery and reporting in one workspace. I design it and help build it.
+- **[Paramount Health & Wellness](https://mbunganulewiston.com/work/paramount)**, since 2026. Helping a clinic in Portsmouth, Virginia get found by search engines and AI assistants.
 
-I'd love to team up on innovative web applications or community-driven open source projects.
+## On GitHub
 
-### 💬 Ask Me About
+- **[aiChat](https://github.com/Lewiston/aiChat)**: a small AI chat starter, with React and TypeScript in front and Python behind.
+- **[note-taker](https://github.com/Lewiston/note-taker)**: a full-stack notes app with React, Flask and Postgres.
+- **[react-landing-lewiston](https://github.com/Lewiston/react-landing-lewiston)**: Freepik's landing page, rebuilt in React.
 
-Design thinking, branding, system architecture, agentic AI workflows, or how to blend tech with social impact.
+I also write: two [ebooks](https://mbunganulewiston.com/ebooks), on UI/UX design and SEO, and posts on [branding, UX and code](https://mbunganulewiston.com/writing).
 
-### 🌐 Connect with Me
+## How I work
 
-[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mbunganulewiston.com/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m11lewiston@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mbunganu-lewiston/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lewiston)
+I use AI as a tool, with safeguards around it. In the workflows I build, a script checks that every figure in a report traces back to real data, nothing is estimated, and anything that costs money waits for a person to say yes.
 
-### ✍️ Blog & Content
+Mostly JavaScript, TypeScript and Python.
 
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/https://medium.com/@m11lewiston)
+## Say hello
 
-### 💖 Support My Work
-
-### ⚡ Fun Fact
-
-When I'm not coding, you'll find me running the trails, shooting hoops, penning philosophical essays, or getting lost in a good film.
-
----
-
-<div align="center">
-
-**Thanks for visiting!** 🙏
-
-</div>
+Tell me what you want designed, built or untangled: [designbylewiston@gmail.com](mailto:designbylewiston@gmail.com), or [LinkedIn](https://www.linkedin.com/in/mbunganu-lewiston/).
